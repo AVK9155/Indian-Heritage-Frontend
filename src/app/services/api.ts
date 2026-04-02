@@ -3,8 +3,7 @@
 // Base URL: http://localhost:5000
 // ============================================================
 
-const BASE_URL = 'http://localhost:5000/api';
-
+const BASE_URL = 'https://indian-heritage-backend-7ezt.onrender.com/api';
 // ── Token helpers ────────────────────────────────────────────
 export const getToken = (): string | null => localStorage.getItem('jwt_token');
 export const setToken = (token: string) => localStorage.setItem('jwt_token', token);
